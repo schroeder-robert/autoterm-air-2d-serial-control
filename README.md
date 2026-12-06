@@ -1,5 +1,12 @@
 # Autoterm Air 2D Control
 
+> [!WARNING]
+> **This repository is outdated and no longer maintained.**
+> The documentation has moved to **[re-autoterm](https://github.com/schroeder-robert/re-autoterm)**,
+> which is up to date: corrected settings and status fields, more status codes,
+> confidence marks for every field, open questions and a tool to build and
+> decode frames. Please use and contribute there.
+
 This documentation is a result of a reverse engineering process and is not complete nor immaculate. Feel free to add your or correct these findings.
 
 &nbsp;
